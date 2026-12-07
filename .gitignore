@@ -1,0 +1,47 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+logs/
+
+# Browser profiles and Playwright state
+browser_profile/
+playwright-profile/
+.playwright/
+playwright/.cache/
+
+# Credentials and environment secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+client_secret*.json
+secrets.*
+
+# Generated datasets and runtime checkpoints (keep directory placeholder)
+output/*.csv
+output/*.json
+output/completed_cities.txt
+!output/.gitkeep
